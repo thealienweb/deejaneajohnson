@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Networking Labs | Dee-Jane-A Johnson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span class="logo-dot"></span>Dee-Jane-A Johnson</a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#contact" class="cta-link">Get in Touch</a></li>
+      </ul>
+      <button class="mobile-toggle" onclick="document.getElementById('navbar').classList.toggle('open')" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section style="padding-top: 8rem; padding-bottom: 2rem;">
+    <div class="container">
+      <p style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); letter-spacing: 0.08em; margin-bottom: 1.5rem;">
+        <a href="index.html" style="color: var(--text-muted);">Home</a>
+        &nbsp;›&nbsp;
+        <a href="index.html#projects" style="color: var(--text-muted);">Projects</a>
+        &nbsp;›&nbsp;
+        <span style="color: var(--text-secondary);">Networking Labs</span>
+      </p>
+      <div class="reveal">
+        <div class="section-label">Labs</div>
+        <h2 class="section-title">Networking Labs</h2>
+        <p class="section-subtitle">Cisco Packet Tracer simulations, network configurations, and lab reports from my networking coursework.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LABS -->
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="projects-grid">
+
+        <!-- LAB 01 -->
+        <div class="project-card reveal">
+          <span class="project-number">LAB 01</span>
+          <h3>Local Area Network (LAN) Simulation</h3>
+          <p>Designed and configured a small office LAN — including router setup, switch configuration, and end-device connectivity using static IP addressing.</p>
+          <div class="project-tags">
+            <span class="project-tag">LAN</span>
+            <span class="project-tag">IP Addressing</span>
+            <span class="project-tag">Routing</span>
+            <span class="project-tag">Switching</span>
+            <span class="project-tag">Cisco Packet Tracer</span>
+          </div>
+          <!-- Replace href with your actual PDF path, e.g. labs/lab-01-lan.pdf -->
+          <a href="labs/lab-01-lan.pdf" target="_blank" class="project-link">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            View Lab Report
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+          </a>
+        </div>
+
+        <!-- LAB 02 -->
+        <div class="project-card reveal">
+          <span class="project-number">LAB 02</span>
+          <h3>VLAN Configuration &amp; Inter-VLAN Routing</h3>
+          <p>Configured VLANs across multiple switches and implemented inter-VLAN routing using a router-on-a-stick setup to segment network traffic between departments.</p>
+          <div class="project-tags">
+            <span class="project-tag">VLAN</span>
+            <span class="project-tag">Trunk Ports</span>
+            <span class="project-tag">Inter-VLAN Routing</span>
+            <span class="project-tag">802.1Q</span>
+            <span class="project-tag">Cisco Packet Tracer</span>
+          </div>
+          <a href="labs/lab-02-vlan.pdf" target="_blank" class="project-link">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            View Lab Report
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+          </a>
+        </div>
+
+        <!-- LAB 03 -->
+        <div class="project-card reveal">
+          <span class="project-number">LAB 03</span>
+          <h3>DHCP Server Configuration</h3>
+          <p>Set up a DHCP server to dynamically assign IP addresses, subnet masks, default gateways, and DNS server addresses to client devices across a network.</p>
+          <div class="project-tags">
+            <span class="project-tag">DHCP</span>
+            <span class="project-tag">Dynamic Addressing</span>
+            <span class="project-tag">DNS</span>
+            <span class="project-tag">Server Config</span>
+            <span class="project-tag">Cisco Packet Tracer</span>
+          </div>
+          <a href="labs/lab-03-dhcp.pdf" target="_blank" class="project-link">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            View Lab Report
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+          </a>
+        </div>
+
+        <!-- LAB 04 -->
+        <div class="project-card reveal">
+          <span class="project-number">LAB 04</span>
+          <h3>Static &amp; Dynamic Routing (RIP)</h3>
+          <p>Compared static routing and dynamic routing using RIP across a multi-router topology, analysing convergence and routing table updates.</p>
+          <div class="project-tags">
+            <span class="project-tag">Static Routing</span>
+            <span class="project-tag">RIP</span>
+            <span class="project-tag">Routing Tables</span>
+            <span class="project-tag">Convergence</span>
+            <span class="project-tag">Cisco Packet Tracer</span>
+          </div>
+          <a href="labs/lab-04-routing.pdf" target="_blank" class="project-link">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            View Lab Report
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+          </a>
+        </div>
+
+        <!-- LAB 05 -->
+        <div class="project-card reveal">
+          <span class="project-number">LAB 05</span>
+          <h3>Network Address Translation (NAT)</h3>
+          <p>Implemented static and dynamic NAT on a Cisco router to allow private network hosts to communicate with the public internet, including PAT configuration.</p>
+          <div class="project-tags">
+            <span class="project-tag">NAT</span>
+            <span class="project-tag">PAT</span>
+            <span class="project-tag">Private IP</span>
+            <span class="project-tag">WAN</span>
+            <span class="project-tag">Cisco Packet Tracer</span>
+          </div>
+          <a href="labs/lab-05-nat.pdf" target="_blank" class="project-link">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            View Lab Report
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+          </a>
+        </div>
+
+        <!-- LAB 06 -->
+        <div class="project-card reveal">
+          <span class="project-number">LAB 06</span>
+          <h3>Wireless Network Configuration</h3>
+          <p>Configured a wireless access point with WPA2 security and SSID settings, connecting wireless client devices to a mixed wired/wireless topology.</p>
+          <div class="project-tags">
+            <span class="project-tag">WiFi</span>
+            <span class="project-tag">WPA2</span>
+            <span class="project-tag">Access Point</span>
+            <span class="project-tag">SSID</span>
+            <span class="project-tag">Cisco Packet Tracer</span>
+          </div>
+          <a href="labs/lab-06-wireless.pdf" target="_blank" class="project-link">
+            <svg width="14" height="none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            View Lab Report
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+          </a>
+        </div>
+
+        <!-- MORE COMING -->
+        <div class="project-card coming-soon reveal">
+          <div class="coming-soon-icon">
+            <svg width="24" height="24" fill="none" stroke="var(--text-muted)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+          <h3>More Labs Coming</h3>
+          <p>Additional networking labs will be added here</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Dee-Jane-A Johnson. Built with purpose.</p>
+    </div>
+  </footer>
+
+  <script>
+    const glow = document.getElementById("cursorGlow");
+    document.addEventListener("mousemove", e => { glow.style.left = e.clientX + "px"; glow.style.top = e.clientY + "px"; });
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("visible"); });
+    }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+    window.addEventListener("scroll", () => {
+      document.getElementById("navbar").style.padding = window.scrollY > 50 ? "0.75rem 2rem" : "1.25rem 2rem";
+    });
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => document.getElementById("navbar").classList.remove("open"));
+    });
+  </script>
+</body>
+</html>
